@@ -1,0 +1,23 @@
+h1{
+    font-size: 50px;
+    background-color: red;
+    text-align: center;
+    font-family: cursive;
+    border: solid;
+    border-radius: 20px;
+    background-image: url("bgi.jpeg");
+}h1:active{
+    color: aliceblue;
+}
+h2{
+    font-size: larger;
+}
+h3{
+    font-size: larger;
+}
+h4{
+    font-size: larger;
+}
+h5{
+    font-size: larger;
+}
